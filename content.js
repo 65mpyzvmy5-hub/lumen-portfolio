@@ -12,7 +12,7 @@ window.LUMEN = {
   name: 'Yuxi Sun',
   nameEn: 'Yuxi Sun',
   title: '数学与计算机科学 · 软件开发',
-  location: 'La Jolla, CA',
+  location: 'La Jolla, CA & Beijing, China',
   intro: 'UC San Diego 数学与计算机科学本科在读。求职意向：北京软件开发实习，可于 2027 年 6 月中旬至 9 月中旬全职实习。',
   resumePdf: '#',   // 有 PDF 简历的话填链接
 
